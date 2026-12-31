@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel GO - Booking</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+    <nav class="navbar">
+        <h1 class="logo">Travel GO</h1>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="booking.html">Book Now</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="login.html">Login/Register</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Banner -->
+<section class="page-banner">
+    <h2>Book Your Dream Trip</h2>
+    <p>Fill the form below to reserve your package</p>
+</section>
+
+<!-- Booking Form -->
+<section class="booking-section">
+    <div class="booking-box">
+        <h2>Booking Form</h2>
+
+        <form action="book.php" method="POST">
+
+            <input type="text" name="name" placeholder="Enter Full Name" required>
+
+            <input type="text" name="phone" placeholder="Enter Mobile Number" required>
+
+            <input type="email" name="email" placeholder="Enter Email Address" required>
+
+            <select name="destination" required>
+                <option value="">Select Destination</option>
+                <option>Goa</option>
+                <option>Manali</option>
+                <option>Jaipur</option>
+                <option>Kashmir</option>
+                <option>Kerala</option>
+                <option>Shimla</option>
+            </select>
+
+            <input type="date" name="travel_date" required>
+
+            <input type="number" name="persons" placeholder="Number of Persons" required>
+
+            <textarea name="message" rows="4" placeholder="Special Request (Optional)"></textarea>
+
+            <button type="submit" class="btn">Book Now</button>
+
+        </form>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Travel GO | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
